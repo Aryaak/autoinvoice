@@ -134,7 +134,6 @@ export default function InvoiceGenerator() {
     N(10); st(C.mid);
     doc.text(invoice.paymentTo.email, ML, curY);
     
-    // Invoice details below "INVOICE"
     N(9); st(C.muted);
     doc.text("Nomor:", PW - MR - 45, curY, { align: "right" });
     st(C.ink); B(9);
